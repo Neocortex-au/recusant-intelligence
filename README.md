@@ -1,4 +1,6 @@
-# Repo Template — AI Agentic SDLC
+# Recusant Intelligence
+
+Built from [repo-template.bardenhagen.xyz](https://github.com/peterjbardenhagen/repo-template.bardenhagen.xyz) v3.0.0 — AI Agentic SDLC.
 
 **Version:** 3.0.0 · **Last updated:** 14 October 2026 · [Changelog](CHANGELOG.md)
 
